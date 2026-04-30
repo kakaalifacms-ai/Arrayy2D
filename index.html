@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kasir Toko</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>Kasir Toko</h1>
+
+  <div class="card form">
+    <input type="text" id="nama" placeholder="Nama Barang">
+    <input type="number" id="harga" placeholder="Harga">
+    <button onclick="tambahBarang()">Tambah</button>
+  </div>
+
+  <!-- Tabel hilang dulu -->
+  <div class="card" id="boxTabel" style="display: none;">
+    <table>
+      <thead>
+        <tr>
+          <th>Barang</th>
+          <th>Harga</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="data"></tbody>
+    </table>
+  </div>
+
+  <div class="card total">
+    Total: Rp <span id="totalHarga">0</span>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html
